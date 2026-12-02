@@ -1,4 +1,4 @@
-from database import dataclass
+from dataclasses import dataclass
 
 
 @dataclass
@@ -7,3 +7,8 @@ class Coach:
     name: str
     surname: str
     patronymic: str | None = None
+
+    @property
+    def full_name(self) -> str:
+        """Служебное поле: ФИО одной строкой (в БД не хранится)."""
+        return " ".join(p for p in (self.surname, self.name, self.patronymic) if p)

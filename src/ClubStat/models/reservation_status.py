@@ -1,6 +1,7 @@
-from database import dataclass
+from dataclasses import dataclass
+
 
 @dataclass
-class Reservation_status:
+class ReservationStatus:
     reservation_status_id: int
     name: str
