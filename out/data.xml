@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<reservations>
+    <reservation>
+        <reservation_id>1</reservation_id>
+        <reservation_date>2026-12-03 14:12</reservation_date>
+        <status>
+            <id>1</id>
+            <name>Активна</name>
+        </status>
+        <visitor>
+            <user_id>2</user_id>
+            <login>misha</login>
+            <surname>adfa</surname>
+            <name>mi</name>
+            <patronymic>a</patronymic>
+        </visitor>
+        <workout>
+            <workout_id>1</workout_id>
+            <name>d2fdwe</name>
+            <description>wefwf</description>
+            <coaches>
+                <coach>
+                    <coach_id>1</coach_id>
+                    <surname>wfw</surname>
+                    <name>vcsv</name>
+                    <patronymic>w</patronymic>
+                </coach>
+            </coaches>
+        </workout>
+        <admin />
+    </reservation>
+</reservations>

@@ -1,0 +1,21 @@
+- reservation_id: 1
+  reservation_date: "2026-12-03 14:12"
+  status:
+    id: 1
+    name: Активна
+  visitor:
+    user_id: 2
+    login: misha
+    surname: adfa
+    name: mi
+    patronymic: a
+  workout:
+    workout_id: 1
+    name: d2fdwe
+    description: wefwf
+    coaches:
+      - coach_id: 1
+        surname: wfw
+        name: vcsv
+        patronymic: w
+  admin: null

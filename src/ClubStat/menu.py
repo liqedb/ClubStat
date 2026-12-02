@@ -3,7 +3,9 @@ from src.ClubStat import auth
 from src.ClubStat.console import input_int, print_table, safe
 from src.ClubStat.constants import MAX_PARTICIPANTS
 from src.ClubStat.models.users import User
-from src.ClubStat.services import coach_service, reservation_service, workout_service
+from src.ClubStat.services import (
+    coach_service, export_service, reservation_service, workout_service,
+)
 
 
 # ---------------------------------------------------------------- вывод данных
@@ -222,6 +224,15 @@ def reservations_menu(admin: User) -> None:
             print("Неизвестная команда")
 
 
+@safe
+def _export(admin: User) -> None:
+    result = export_service.export_data(admin)
+    print(f"Выгружено бронирований: {result.records_count}")
+    print("Созданы файлы:")
+    for path in result.files:
+        print(f"  {path}")
+
+
 def admin_menu(user: User) -> None:
     while True:
         print(f"\n===== Администратор ({user.login}) =====")
@@ -230,6 +241,7 @@ def admin_menu(user: User) -> None:
         print("3. Меню бронирований")
         print("4. Добавить администратора")
         print("5. Сменить пароль")
+        print("6. Экспорт данных (JSON, CSV, XML, YAML)")
         print("0. Выход")
         choice = input("Выберите действие: ").strip()
 
@@ -243,6 +255,8 @@ def admin_menu(user: User) -> None:
             auth.add_admin(user)
         elif choice == "5":
             auth.change_password(user)
+        elif choice == "6":
+            _export(user)
         elif choice == "0":
             break
         else:

@@ -1,0 +1,2 @@
+﻿reservation_id,reservation_date,status_id,status_name,visitor_user_id,visitor_login,visitor_surname,visitor_name,visitor_patronymic,workout_workout_id,workout_name,workout_description,workout_coaches_coach_id,workout_coaches_surname,workout_coaches_name,workout_coaches_patronymic,admin
+1,2026-12-03 14:12,1,Активна,2,misha,adfa,mi,a,1,d2fdwe,wefwf,1,wfw,vcsv,w,
